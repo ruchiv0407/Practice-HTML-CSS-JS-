@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Registration form for users to sign up with their personal information.">
+    <title>Registration Form</title>
+</head>
+<body>
+    <form>
+        <picture>
+            <source srcset="p1.jpg" media="(orientation: portrait)">
+            <img src="p2.jpg" alt="robot">
+        </picture>
+    </br>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Full Name" required><br>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Email" required><br>
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Password" minlength="4" required><br>
+        <label for="phone number">Phone number</label>
+        <input type="tel" id="phone number" placeholder="Phone number" maxlength="10"required><br>
+        <label for="date of birth">Date of Birth</label>
+        <input type="date" id="date of birth" placeholder="Date of Birth" required><br>
+        <label for="gender">Gender</label>
+        <fieldset>
+            <legend>Choose your gender</legend>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+        </fieldset>
+        <fieldset>
+            <legend>Choose your skills</legend>
+            <input type="checkbox" id="html" name="skills" value="html">
+            <label for="html">HTML</label>
+            <input type="checkbox" id="css" name="skills" value="css">
+            <label for="css">CSS</label>
+            <input type="checkbox" id="javascript" name="skills" value="javascript">
+            <label for="javascript">JavaScript</label>
+        </fieldset>
+        <label for="branch">Branch</label>
+        <select id="branch" name="branch">
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="mech">MECH</option>
+            <option value="civil">CIVIL</option>
+        </select><br>
+        <label for="address">Address</label>
+        <textarea id="address" name="address" placeholder="Address"></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
