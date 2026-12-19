@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="college Registration form">
+    <title>College form</title>
+</head>
+<body>
+    <form>
+    <h1>College Registration Form</h1>
+    <h2>Personal Details</h2>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Full Name" name="name" required>
+    <br>
+    <br>
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Email address" name="email" required>
+    <br>
+    <br>
+    <label for="phoneNo">Phone Number</label>
+    <input type="tel" id="phoneNo" placeholder="Phone number" name="phoneNo" required>
+    <br>
+    <br>
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" placeholder="Date Of Birth" required>
+    <br>
+    <br>
+    <fieldset>
+        <legend>Choose your Gender</legend>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other" required>
+        <label for="other">Other</label>
+    </fieldset>
+    <h2>Academic Details</h2>
+    <label for="college name">College name</label>
+    <input type="text" id="college name" placeholder="college name">
+    <br>
+    <br>
+    <label for="University">University</label>
+    <input type="text" id="University" placeholder="university">
+    <br>
+    <br>
+    <label for="Branch">Branch</label>
+    <select name="Branch" id="Branch">
+        <option value="CSE">CSE</option>
+        <option value="IT">IT</option>
+        <option value="AIML">AIML</option>
+        <option value="ECE">ECE</option>
+    </select>
+    <br>
+    <br>
+    <label for="Current Semester">Current Semester</label>
+    <select name="Semester" id="Current Semester">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+    </select>
+    <br>
+    <br>
+    <label for="CGPA">CGPA</label>
+    <input type="number" id="CGPA" placeholder="CGPA">
+    <br>
+    <br>
+    <h2>Additional details</h2>
+    <br>
+    <br>
+    <fieldset>
+    <legend>Choose your Technical skills</legend>
+    <br>
+    <br>
+    <input type="checkbox" id="HTML" name="skills" value="HTML">
+    <label for="HTML">HTML</label>
+    <br>
+    <input type="checkbox" id="JavaScript" name="skills" value="JavaScript">
+    <label for="JavaScript">JavaScript</label>
+    <br>
+    <input type="checkbox" id="java" name="skills" value="java">
+    <label for="java">java</label>
+    <br>
+    <input type="checkbox" id="Python" name="skills" value="Python">
+    <label for="Python">Python</label>
+    <br>
+    </fieldset>
+    <br>
+    <br>
+    <label for="resume">Resume</label>
+    <input type="file" id="resume" placeholder="Resume uploaded">
+    <br>
+    <br>
+    <label for="url">LinkedIn Profile URL</label>
+    <input type="url" id="url" placeholder="https://example.com" name="url">
+    <br>
+    <br>
+    <label for="giturl">GitHub URL</label>
+    <input type="url" id="giturl" placeholder="https://example.com">
+    <br>
+    <button>Submit</button>
+    </form>
+</body>
+</html>
