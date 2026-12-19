@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Internship portal">
+    <title>Internship Application Portal</title>
+</head>
+<body>
+    <form>
+        <h1>Internship Application Portal</h1>
+        <section>
+            <h2>Applicant information</h2>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Full Name" name="name" required>
+    <br>
+    <br>
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Email address" name="email" required>
+    <br>
+    <br>
+    <label for="phoneNo">Phone Number</label>
+    <input type="tel" id="phoneNo" placeholder="Phone number" name="phoneNo" required>
+    <br>
+    <br>
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" placeholder="Date Of Birth" required>
+    <br>
+    <br>
+<fieldset>
+    <legend>Current Location</legend>
+
+    <label for="country">Country:</label>
+    <input type="text" id="country" name="country" required>
+
+    <br><br>
+
+    <label for="state">State:</label>
+    <input type="text" id="state" name="state" required>
+
+    <br><br>
+
+    <label for="city">City:</label>
+    <input type="text" id="city" name="city" required>
+
+    <br><br>
+
+    <label for="address">Full Address:</label>
+    <textarea id="address" name="address" rows="4" required></textarea>
+
+    <br><br>
+
+    <label for="pincode">PIN Code:</label>
+    <input type="text" id="pincode" name="pincode"
+           pattern="[0-9]{6}" maxlength="6" required>
+</fieldset>
+    </section>
+    <br>
+    <br>
+    <section>
+    <h2>Education</h2>
+    <label for="college name">College name</label>
+    <input type="text" id="college name" placeholder="college name">
+    <br>
+        <label for="Degree">Degree</label>
+    <select name="Degree" id="Degree">
+        <option value="Btech">Btech</option>
+        <option value="BCA">BCA</option>
+        <option value="BSC">BSC</option>
+        <option value="BA">BA</option>
+    </select>
+        <label for="Branch">Branch</label>
+        <select name="Branch" id="Branch">
+        <option value="CSE">CSE</option>
+        <option value="IT">IT</option>
+        <option value="AIML">AIML</option>
+        <option value="ECE">ECE</option>
+    </select>
+    <br>
+    <br>
+        <label for="year">Graduation year</label>
+        <input type="number" id="year" name="graduation year" maxlength="4" minlength="4">
+    <br>
+    <br>
+        <label for="CGPA">CGPA</label>
+    <input type="number" id="CGPA" placeholder="CGPA">
+    <br>
+    <br>
+    </section>
+    <section>
+        <h2>Technical Skills</h2>
+    <fieldset>
+            <legend>choose your programming languages</legend>
+        <br>
+        <br>
+        <label for="Programming languages">Programming languages</label>
+        <br>
+        <input type="checkbox" id="HTML" name="skills" value="HTML">
+        <label for="HTML">HTML</label>
+        <br>
+        <input type="checkbox" id="JavaScript" name="skills" value="JavaScript">
+        <label for="JavaScript">JavaScript</label>
+        <br>
+        <input type="checkbox" id="java" name="skills" value="java">
+        <label for="java">java</label>
+        <br> 
+        <input type="checkbox" id="Python" name="skills" value="Python">
+        <label for="Python">Python</label>
+        <br>
+    </fieldset>
+    <fieldset>
+        <legend>choose frontend technologies</legend>
+        <br>
+        <br>
+        <input type="checkbox" id="Css" name="css" value="HTML">
+        <label for="css">css</label>
+        <br>
+        <input type="checkbox" id="JavaScript" name="skills" value="JavaScript">
+        <label for="JavaScript">JavaScript</label>
+        <br>
+        <input type="checkbox" id="reactjs" name="skills" value="reactjs">
+        <label for="reactjs">reactjs</label>
+        <br> 
+        <input type="checkbox" id="Python" name="skills" value="Python">
+        <label for="nodejs">nodejs</label>
+        <br>
+    </fieldset>
+    <br>
+     <label for="giturl">GitHub URL</label>
+    <input type="url" id="giturl" placeholder="https://example.com">
+    <br>
+    <label for="portfolio">portfolio url</label>
+    <input type="url" id="portfolio" placeholder="https://example.com">
+    </section>
+    <section>
+        <h2>Application Details</h2>
+        <br>
+        <label for="role">Internship role</label>
+    <select name="role" id="role">
+        <option value="web developer">web developer</option>
+        <option value="data analyst">data analyst</option>
+        <option value="ai engineer">ai engineer</option>
+        <option value="block chain">block chain</option>
+    </select>
+    <label for="duration">Internship duration</label>
+    <input type="number" id="duration" name="Internship duration">
+    <br>
+    <label for="resume">Resume</label>
+    <input type="file" id="resume" placeholder="Resume uploaded">
+    <br>
+    <label for="cover letter">cover letter</label>
+    <input type="file" id="cover letter" placeholder="cover letter">
+    <br>
+    <label for="Q">Why should we select you?</label>
+    <textarea id="Q"></textarea>
+    </section>
+    <section>
+        <fieldset>
+    <legend>Declaration & Agreement</legend>
+
+    <input type="checkbox" id="agreement"
+           name="agreement" value="accepted" required>
+
+    <label for="agreement">
+        I confirm that the information provided by me is correct
+        and I agree to the terms and conditions.
+    </label>
+        </fieldset>
+
+        <button>submit</button>
+        <button>Reset</button>
+    </section>
+    </form>
+</body>
+</html>
