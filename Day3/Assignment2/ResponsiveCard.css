@@ -1,0 +1,224 @@
+h1 {
+    display: flex;
+    justify-content: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat(2,1fr);
+    row-gap: 15px;
+    column-gap: 15px;
+}
+.lipstick {
+border: 2px solid black;
+border-radius: 2px;
+height:350px;
+text-align: center;
+}
+.lipstick img {
+    width:100%;
+    height: 200px;
+}
+.lipstick h3 {
+    height:20px;
+    margin-bottom:10px;
+    margin-top: 10px;
+    text-align: center;
+}
+.lipstick p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding:0px 10px;
+}
+.lipstick button  {
+    padding:1px 1px;
+    width:100px;
+    margin-bottom: 5px;
+}
+
+.lipstick a {
+    padding:1px 2px;
+    text-decoration: none;
+    color: black;
+}
+
+.eye {
+border: 2px solid black;
+border-radius: 2px;
+text-align: center;
+
+}
+.eye img {
+    width:100%;
+    height: 200px;
+}
+.eye h3 {
+    height:20px;
+    margin-bottom:10px;
+    margin-top: 10px;
+text-align: center;
+}
+.eye p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding:0px 10px;
+    text-align: center;
+}
+.eye button  {
+    padding:1px 1px;
+    width:100px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.eye a {
+    padding:1px 2px;
+    text-decoration: none;
+    color: black;
+}
+
+.mascara {
+border: 2px solid black;
+border-radius: 2px;
+text-align: center;
+
+}
+.mascara img {
+    width:100%;
+    height: 200px;
+}
+.mascara h3 {
+    height:20px;
+    margin-bottom:10px;
+    margin-top: 10px;
+}
+.mascara p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding:0px 10px;
+}
+.mascara button  {
+    padding:1px 1px;
+    width:100px;
+    margin-bottom: 10px;
+}
+.mascara a {
+    padding:1px 2px;
+    text-decoration: none;
+    color: black;
+}
+
+.blush {
+border: 2px solid black;
+border-radius: 2px;
+text-align: center;
+
+}
+.blush img {
+    width:100%;
+    height: 200px;
+}
+.blush h3 {
+    height:20px;
+    margin-bottom:10px;
+    margin-top: 10px;
+
+}
+.blush p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding:0px 10px;
+}
+.blush button  {
+    padding:1px 1px;
+    width:100px;
+    margin-bottom: 10px;
+}
+.blush a {
+    padding:1px 2px;
+    text-decoration: none;
+    color: black;
+}
+
+
+.lipliner {
+border: 2px solid black;
+border-radius: 2px;
+text-align: center;
+
+}
+.lipliner img {
+    width:100%;
+    height: 200px;
+}
+.lipliner h3 {
+    height:20px;
+    margin-bottom:10px;
+    margin-top: 10px;
+}
+.lipliner p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding:0px 10px;
+}
+.lipliner button  {
+    padding:1px 1px;
+    width:100px;
+    margin-bottom: 10px;
+}
+.lipliner a {
+    padding:1px 2px;
+    text-decoration: none;
+    color: black;
+}
+
+.contour {
+border: 2px solid black;
+border-radius: 2px;
+text-align: center;
+
+}
+.contour img {
+    width:100%;
+    height: 200px;
+}
+.contour h3 {
+    height:20px;
+    margin-bottom:10px;
+    margin-top: 10px;
+}
+.contour p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding:0px 10px;
+}
+.contour button  {
+    padding:1px 1px;
+    width:100px;
+    margin-bottom: 10px;
+}
+.contour a {
+    padding:1px 2px;
+    text-decoration: none;
+    color: black;
+}
+@media (max-width:768px) {
+    .grid {
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows:repeat(3,1fr);
+    row-gap: 15px;
+    column-gap: 15px;
+}
+
+}
+@media (max-width:375px) {
+    .grid {
+    display: grid;
+    grid-template-columns:repeat(1,1fr);
+    grid-template-rows:repeat(6,1fr);
+    row-gap: 15px;
+    column-gap: 15px;
+}
+
+}
