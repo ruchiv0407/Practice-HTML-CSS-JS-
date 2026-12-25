@@ -1,0 +1,258 @@
+
+header {
+    width:100%;
+    height: 50px;
+    border:2px solid black;
+}
+h3 {
+    font-weight: bold;
+    padding: 5px 7px;
+    margin:0px ;
+}
+h3 i{
+    color: black;
+}
+
+.nav {
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-between;
+    align-items: center;
+    background-color:  rgb(149, 90, 72);
+}
+ul {
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    list-style: none;
+    padding-left: 0px;
+}
+ul a {
+    text-decoration: none;
+    color: black;
+}
+.navd i {
+    display: none;
+}
+.nav-btn {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:10px;
+    padding:2px 8px ;
+
+}
+.nav-btn a {
+    text-decoration: none;
+    color: black;
+}
+.navl {
+    border:1px solid black;
+    padding: 1px 3px;
+}
+.navs {
+    border:1px solid black;
+    padding: 1px 3px ;
+}
+.hero {
+    background-image:url("hero-img.jpeg");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width:100%;
+    display: flex;
+    flex-direction: row;
+
+}
+.herolines {
+    width: 40vw;
+    margin-left:8vw;
+    padding-top:10vw ;
+}
+.hamberg-husn {
+    display: none;
+}
+@media(max-width:768px) {
+    body {
+        display: flex;
+        flex-direction: row;
+        margin:0;
+    }
+    header {
+    width:60px;
+    height: 100vh;
+    border:2px solid black;
+    text-align: center;
+}
+.nav {
+    height: 100vh;
+    display: flex;
+    flex-direction:column;
+    justify-content: space-around;
+    align-items: center;
+}
+h3 {
+    padding: 4px 2px;
+    margin: 4px 2px;
+}
+ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:15px;
+    list-style: none;
+}
+.nav-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap:5px;
+}
+.navd i {
+    display: block;
+    font-size:30px ;
+    gap:15px;
+}
+.t-home {
+    display: none;
+}
+.t-about {
+    display: none;
+}
+.t-product {
+    display:none;
+}
+.t-services {
+    display: none;
+}
+.hero {
+    display: flex;
+    width:auto;
+    min-width:0;
+    min-height:100vh;
+    background-size: cover;
+    background-position: center;
+}
+.herolines {
+    width:40%;
+}
+
+}
+.hamberg-menu {
+    display:none;
+}
+
+@media(max-width:350px) {
+/* to change header from vertical to horizontal */
+body {
+    display: flex;
+    flex-direction: row;
+    margin:0;
+}
+.nav {
+    display:none;
+    margin: 0;
+}
+.hamberg-menu{
+    display: block;
+    position: fixed;
+    top:15px;
+    left:15px;
+    font-size: 25px;
+    z-index: 5;
+}
+#hamberg-menu {
+    display: none;
+}
+.menu-btn {
+    display:block;
+    position: fixed;
+    top:15px;
+    left:20px;
+    font-size: 25px;
+    cursor:pointer;
+    color:black;
+}
+.menu {
+    display: block;
+    position:fixed;
+    top:0;
+    left:-250px;
+    width:50%;
+    height: 100vh;
+    background-color: rgb(120, 67, 51);
+    padding:20px;
+    transition:0.4s ease;
+}
+#hamberg-menu:checked~.menu {
+    left:0;
+}
+.close-btn {
+    display:block;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 30px;
+    color:white ;
+    cursor: pointer;
+}
+.menu ul {
+    list-style: none;
+    padding:0;
+    margin:0;
+    text-decoration: underline;
+}
+.menu ul li {
+    margin:15px 0;
+}
+.h1 {
+    top:15px;
+    font-size: 15px;
+    padding-bottom:30px;
+}
+.h1 a {
+    color: rgb(247, 196, 205);
+}
+.hamberg-login {
+    bottom:10px;
+    text-align: center;
+    position: absolute;
+    bottom: 80px;
+    left:40px;
+}
+.hamberg-login a {
+    color: black;
+    font-size: 18px;
+    bottom:10px;
+}
+.hamberg-icon {
+    position:absolute;
+    bottom:120px;
+    left:65px;
+    color:rgb(129, 127, 127);
+    font-size:18px;
+
+}
+.hamberg-husn {
+    display: block;
+    position: fixed;
+    left:60px;
+    top:15px;
+    font-size: 20px;
+}
+.hamberg-husn a {
+    color: black;
+    font-size:25px;
+}
+.herolines h2 {
+    display: none;
+}
+.herolines {
+    margin-top: 40px;
+}
+
+
+
+}
+
